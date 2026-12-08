@@ -12,11 +12,12 @@ Task Tracker Application for software teams
 
 ## Read first
 
-1. `docs/design/architecture/` and `docs/design/`: the architecture, HLD and LLDs. Follow them.
-2. `docs/plan/`: the plan and the requirements. `docs/product/`: the product documents, backlog and stories.
-3. `docs/design/architecture/decisions/`: the architecture decisions (ADRs).
-4. `PROGRESS.md` (the activity log: every change to the arena, newest first, with where the loop stands now) and, when present, `STATE.md` (the team’s story: ground rules, key decisions, open threads and a chapter per day) with its graph in `docs/state/graph.json` (decisions, rules, requirements, questions, risks and actions, with their keys such as D-003).
-5. Follow the ground rules in `STATE.md` and do not undo a key decision without raising it in the arena.
+1. When present, start from `STATE.md`, the product playbook: what is true now and why. It opens with the card (product, stage, next gate, goal, team, open items), then the product and its scope (REQ-), the story so far, the phases, plan and deadlines, decisions (D-), architecture, ground rules (RULE-), the file index (F-), team and roles, open threads (Q-, RISK-, A-), what needs confirmation and a timeline. Its graph for machines is `docs/state/graph.json`, with the same keys.
+2. `docs/design/architecture/` and `docs/design/`: the architecture, HLD and LLDs. Follow them.
+3. `docs/plan/`: the plan and the requirements. `docs/product/`: the product documents, backlog and stories.
+4. `docs/design/architecture/decisions/`: the architecture decisions (ADRs).
+5. `PROGRESS.md`: the activity log, every change to the arena in order, newest first, with where the loop stands now. Read it for detail the playbook links to.
+6. Follow the ground rules in `STATE.md` and do not undo a decision without raising it in the arena.
 
 ## How to work
 
